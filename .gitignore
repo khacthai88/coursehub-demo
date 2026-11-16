@@ -10,3 +10,6 @@ backend/.env
 .env.local
 node_modules/
 dist/
+.env.docker
+.venv/
+.pytest_cache/
